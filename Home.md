@@ -33,3 +33,18 @@ Welcome to the iceberg wiki!
 * Dockerfile
 * 共有しやすいUI検討
   * トリップキーを知る者はファイルを閲覧できるようにするとか
+
+# 公開ファイルの例
+
+以下のテキストをMeta dataのエリアに記入すれば該当ファイルの閲覧・ダウンロードが可能になる。
+
+    1c1d9aee45a1a8879d1b41e322ee040422ce329a:digest=8804de5b02d216b0e752bb1bdb4fbca3b19f9357
+    1c1d9aee45a1a8879d1b41e322ee040422ce329a:name=2013-11-24_21.50.33.png
+    6e8257ab4b783531b5c7f6eb72879aad1b734a87:digest=c7edc67bc6f649ecd0a058cbdb3a9b3f6110fad2
+    6e8257ab4b783531b5c7f6eb72879aad1b734a87:name=2013-11-10_23.35.44.jpg
+    b668ce6b91bcec7804a56023848f975fd70c3343:digest=a17209d765d62d0537d65e1fb9653dca125b71f9
+    b668ce6b91bcec7804a56023848f975fd70c3343:name=Sandbox.apk
+    e830d5a573e1eb2dcc86097b4cd95b58220e7fbb:digest=111f66c60a7e82e4a9b57cd5354cb761d24154ba
+    e830d5a573e1eb2dcc86097b4cd95b58220e7fbb:name=2013-11-24_21.53.24.jpg
+
+このようなテキストをプライベートGistや公開範囲を決められるグループウェアなどに公開するといった使い方ができる。
