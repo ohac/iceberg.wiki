@@ -19,6 +19,7 @@ Demo site: http://box.sighash.info/
 * FIFOでのファイル削除
 * トリップ(Tripcode)でのタグ付け
 * トリップ毎のポイント加算減算処理
+  * ポイントの単位は現状 MiB/Round
   * 新規トリップ作成時に加算(テスト用)
   * 既存トリップへのファイル追加時に加算(テスト用)
   * FIFOから削除されるときの減算と再追加(1MiBで1ポイント)
@@ -33,13 +34,16 @@ Demo site: http://box.sighash.info/
 * 仮想通貨でのトリップ毎のポイント加算
 * API化
 * Dropboxのようなことができるツール(APIを使う)
+  * クライアント側での暗号化・復号化
+  * Proof of Resource (ファイル断片ハッシュの検証API)でのサーバーの健全性の検証
+  * メタデータの自動バックアップ (private gist、S3、USBメモリ、Dropboxなどへ)
 * 分散サーバー対応
   * 信用できるサーバー群を登録
   * 自動での冗長化
   * リンクの分散
-  * Proof of Resource (ファイル断片ハッシュの検証API)
 * S3対応
 * Dockerfile
+* Androidアプリ
 * 共有しやすいUI検討
   * トリップキーを知る者はファイルを閲覧できるようにするとか
 
