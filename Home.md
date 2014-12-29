@@ -74,6 +74,7 @@ Demo site: http://box.sighash.info/
 * 動画対応
 * 画像、音声、動画をインラインで一覧、再生できる機能
   * SoundCloudっぽく
+* Twitter Cards対応
 
 # 公開ファイルの例
 
