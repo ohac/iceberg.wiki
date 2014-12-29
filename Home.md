@@ -1,6 +1,8 @@
 Welcome to the iceberg wiki!
 日本語ですいません。
 
+Demo site: http://box.sighash.info/
+
 # 仕様
 
 * [[API]]
