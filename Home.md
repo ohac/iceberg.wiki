@@ -40,6 +40,7 @@ Demo site: http://box.sighash.info/
 * トリップ毎のポイント加算
   * 管理者パスワードでの加算UI
   * 仮想通貨での加算
+  * CAPTCHAページでの加算
 * トリップ毎の編集機能
   * タイトルを付ける機能
   * メモ機能
@@ -75,7 +76,10 @@ Demo site: http://box.sighash.info/
   * 暗号化キーの一覧用の拡張子を決め、そのリンクを踏めば一気にキーの取り込みができるとか
 * 画像、音声、動画をインラインで一覧、再生できる機能
   * SoundCloudっぽく
-* Twitter Cards対応
+* Twitter Cards, OGP対応
+* HTTPSじゃないときは何か警告メッセージを表示する仕掛け
+* Base64か56あたりを使ってURLなどを短くする
+* digestとnameをCSVにしてlocalStorageの節約
 
 # 公開ファイルの例
 
