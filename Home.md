@@ -28,6 +28,7 @@ Demo site: http://box.sighash.info/
   * FIFOから削除されるときの減算と再追加(1MiBで1ポイント)
 * API化
   * 平文アップロード
+* 動画対応(WebMのみ)
 
 # 今後の予定と妄想
 
@@ -71,7 +72,7 @@ Demo site: http://box.sighash.info/
 * Androidアプリ
 * 共有しやすいUI検討
   * トリップキーを知る者はファイルを閲覧できるようにするとか
-* 動画対応
+  * 暗号化キーの一覧用の拡張子を決め、そのリンクを踏めば一気にキーの取り込みができるとか
 * 画像、音声、動画をインラインで一覧、再生できる機能
   * SoundCloudっぽく
 * Twitter Cards対応
@@ -84,3 +85,7 @@ Demo site: http://box.sighash.info/
     3e46eb14b4a81261f83abd5a0434e181c331dd04:name=lgtm.png
 
 このようなテキストをプライベートGistや公開範囲を決められるグループウェアなどに公開するといった使い方ができる。
+
+これでは面倒なので、以下のようなリンクから表示すれば自動的にlocalStorageに追加できるようにした。
+
+http://box.sighash.info/show/3f636ca05f41c4a6dfd5f8cbc7a9dc0125b9a9b7?digest=cafcc2df4c3998ba5ab94b5262ef3369502488f7&filename=jBRA8.webm
