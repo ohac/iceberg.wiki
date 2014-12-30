@@ -29,6 +29,7 @@ Demo site: http://box.sighash.info/
 * API化
   * 平文アップロード
 * 動画対応(WebMのみ)
+* Twitter Card対応(サマリと1MB以下の画像のみ)
 
 # 今後の予定と妄想
 
@@ -74,9 +75,10 @@ Demo site: http://box.sighash.info/
 * 共有しやすいUI検討
   * トリップキーを知る者はファイルを閲覧できるようにするとか
   * 暗号化キーの一覧用の拡張子を決め、そのリンクを踏めば一気にキーの取り込みができるとか
+  * QRコード
 * 画像、音声、動画をインラインで一覧、再生できる機能
   * SoundCloudっぽく
-* Twitter Cards, OGP対応
+* OGP対応(Facebook)
 * HTTPSじゃないときは何か警告メッセージを表示する仕掛け
 * Base64か56あたりを使ってURLなどを短くする
 * digestとnameをCSVにしてlocalStorageの節約
