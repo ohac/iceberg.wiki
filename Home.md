@@ -11,7 +11,7 @@ Demo site: http://box.sighash.info/
 # 今、できていること
 
 * ファイルのアップロード・ダウンロード
-  * txt, jpg, gif, png, mp3 は表示・再生可能
+  * txt, jpg, gif, png, mp3, ogg, flac は表示・再生可能
 * テキストメモのアップロード・ダウンロード
 * サーバー内での入口・出口での暗号・復号処理(暗号鍵を内部で持たない)
   * 暗号鍵は元ファイルのSHA-1(持ち主のみが知っている)
@@ -35,7 +35,7 @@ Demo site: http://box.sighash.info/
 
 ## 優先度高
 
-* テキストメモにlocalStorageの内容をワンクリックで保存
+* テキストメモとlocalStorageの連携(import,export)
 * ファイルの総数ではなく総容量で制限をかける
 * トリップ毎の編集機能
   * タイトルを付ける機能
