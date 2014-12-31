@@ -86,6 +86,7 @@ Demo site: http://box.sighash.info/
   * 信用できるサーバー群を登録
   * 自動での冗長化
   * リンクの分散
+  * 非常駐ノード対応
 * S3対応
 * Dockerfile
 * Androidアプリ
@@ -102,6 +103,7 @@ Demo site: http://box.sighash.info/
 * digestとnameをCSVにしてlocalStorageの節約
 * アーカイブをBitTorrentで配布、RSSで配信
 * 削除機能
+* 国際化(日本語)
 
 # 公開ファイルの例
 
