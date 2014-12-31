@@ -40,6 +40,7 @@ Demo site: http://box.sighash.info/
 
 * テキストメモとlocalStorageの連携(import,export)
 * ファイルの総数ではなく総容量で制限をかける
+* デモ用のファイル(URL)を設定できるようにする
 * API化
   * 保有ファイル一覧
   * 平文ダウンロード
