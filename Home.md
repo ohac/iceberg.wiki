@@ -88,7 +88,9 @@ Demo site: http://box.sighash.info/
   * 信用できるサーバー群を登録
   * 自動での冗長化
   * リンクの分散
+* ソーシャルバックアップ
   * 非常駐ノード対応
+  * Dropbox APIを使ってバックアップに協力
 * S3対応
 * Dockerfile
 * Androidアプリ
