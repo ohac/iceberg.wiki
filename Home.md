@@ -28,6 +28,8 @@ Demo site: http://box.sighash.info/
   * FIFOから削除されるときの減算と再追加(1MiBで1ポイント)
 * API化
   * 平文アップロード
+  * 平文ダウンロード
+  * RAWダウンロード
 * 動画対応(WebMのみ)
 * Twitter Card対応(サマリと1MB以下の画像のみ)
 * トリップ毎の編集機能
@@ -43,8 +45,6 @@ Demo site: http://box.sighash.info/
 * デモ用のファイル(URL)を設定できるようにする
 * API化
   * 保有ファイル一覧
-  * 平文ダウンロード
-  * RAWダウンロード
   * RAWアップロード
   * タグをつける/外す
 * トリップ毎の編集機能
