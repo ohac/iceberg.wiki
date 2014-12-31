@@ -75,6 +75,7 @@ Demo site: http://box.sighash.info/
   * 指定トリップタグのポイント加算手段一覧
   * Proof of Resource (ファイル断片ハッシュの検証API)
   * 信用ノード一覧
+* テキストはインラインフレームじゃなくてtextareaか何かで表示
 * CryptoJSでのクライアント側での暗号化・復号化
   * サーバーのJavaScriptがハッキングされると盗聴されるリスクがある
 * 暗号鍵の指定機能
