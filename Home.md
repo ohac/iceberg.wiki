@@ -29,6 +29,7 @@ Demo site: http://box.sighash.info/
 * API化
   * 平文アップロード
   * 平文ダウンロード
+  * RAWアップロード
   * RAWダウンロード
   * 保有ファイル一覧
   * 保有トリップコード一覧
@@ -46,7 +47,6 @@ Demo site: http://box.sighash.info/
 * ファイルの総数ではなく総容量で制限をかける
 * デモ用のファイル(URL)を設定できるようにする
 * API化
-  * RAWアップロード
   * タグをつける/外す
 * トリップ毎の編集機能
   * タグをつける/外す
@@ -104,6 +104,8 @@ Demo site: http://box.sighash.info/
   * 縮小機能
 * OGP対応(Facebook)
 * HTTPSじゃないときは何か警告メッセージを表示する仕掛け
+* SSL
+  * とりあえずオレオレ証明書で
 * Base64か56あたりを使ってURLなどを短くする
 * digestとnameをCSVにしてlocalStorageの節約
 * アーカイブをBitTorrentで配布、RSSで配信
