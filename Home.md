@@ -109,6 +109,7 @@ Demo site: http://box.sighash.info/
 * アーカイブをBitTorrentで配布、RSSで配信
 * 削除機能
 * 国際化(日本語)
+* コンピューティングの情報引き渡しとしても使えないか
 
 # 公開ファイルの例
 
