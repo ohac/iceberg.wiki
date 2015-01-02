@@ -33,6 +33,8 @@ Demo site: http://box.sighash.info/
   * RAWダウンロード
   * 保有ファイル一覧
   * 保有トリップコード一覧
+* ソーシャルバックアップ
+  * とりあえず全ファイルの同期ができるようになった(icebergsync.rb)
 * 動画対応(WebMのみ)
 * Twitter Card対応(サマリと1MB以下の画像のみ)
 * トリップ毎の編集機能
