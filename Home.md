@@ -1,7 +1,7 @@
 Welcome to the iceberg wiki!
 日本語ですいません。
 
-Demo site: http://box.sighash.info/
+Demo site: https://box.sighash.info/ (SSL対応しました。)
 
 # 仕様
 
@@ -40,6 +40,8 @@ Demo site: http://box.sighash.info/
 * トリップ毎の編集機能
   * タイトルを付ける/外す機能
   * スターを付ける/外す機能
+* SSL
+* デモ用のファイル(URL)を設定できるようにする
 
 # 今後の予定と妄想
 
@@ -47,16 +49,18 @@ Demo site: http://box.sighash.info/
 
 * テキストメモとlocalStorageの連携(import,export)
 * ファイルの総数ではなく総容量で制限をかける
-* デモ用のファイル(URL)を設定できるようにする
+  * 暫定的に小さいファイルは削除しないようにした
 * API化
   * タグをつける/外す
 * トリップ毎の編集機能
   * タグをつける/外す
+* 消えたファイルへのアクセスがあると復活リクエストに追加する
+* ソーシャルバックアップ
+  * 参加ノードの一覧・統計表示
 
 ## 優先度低
 
 * ファイルサイズの表示
-* ファイルが消されている場合の処理をちゃんとする
 * ファイルのベリファイ(ファイル名のSHA-1と合うか検証)
 * RAWファイルが不適切でないかのチェック(エントロピーを調べる?)
 * 例外をちゃんとrescueする(問題を見つけ次第)
@@ -67,7 +71,6 @@ Demo site: http://box.sighash.info/
   * 管理者パスワードでの加算UI
   * 仮想通貨での加算
   * CAPTCHAページでの加算
-* 復活リクエスト
 * ランキング
 * API化
   * 保有トリップタグ一覧
@@ -106,8 +109,6 @@ Demo site: http://box.sighash.info/
   * 縮小機能
 * OGP対応(Facebook)
 * HTTPSじゃないときは何か警告メッセージを表示する仕掛け
-* SSL
-  * とりあえずオレオレ証明書で
 * Base64か56あたりを使ってURLなどを短くする
 * digestとnameをCSVにしてlocalStorageの節約
 * アーカイブをBitTorrentで配布、RSSで配信
