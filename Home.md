@@ -90,6 +90,8 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
   * クライアント側での暗号化・復号化
   * Proof of Resource (ファイル断片ハッシュの検証API)でのサーバーの健全性の検証
   * メタデータの自動バックアップ (Private Gist、S3、USBメモリ、Dropboxなどへ)
+  * ジャストインタイムでの暗号化アップロード
+  * Mercurialのlargefilesをアップロードする機能
 * 分散サーバー対応
   * 信用できるサーバー群を登録
   * 自動での冗長化
