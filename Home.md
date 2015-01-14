@@ -123,6 +123,7 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
   * MIDファイルの変換とか
 * Markdown対応とプレビュー
 * メタアップロード(保有ファイルの暗号化後のSHA-1一覧)
+* WebDAV
 
 # 公開ファイルの例
 
