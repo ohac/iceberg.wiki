@@ -43,6 +43,8 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
 * SSL
 * デモ用のファイル(URL)を設定できるようにする
 * Dockerfile
+* S3対応
+  * ただし、bin/icebergsync.rb コマンドはまだ
 
 # 今後の予定と妄想
 
@@ -100,7 +102,6 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
 * ソーシャルバックアップ
   * 非常駐ノード対応
   * Dropbox APIを使ってバックアップに協力
-* S3対応
 * Androidアプリ
 * 共有しやすいUI検討
   * トリップキーを知る者はファイルを閲覧できるようにするとか
