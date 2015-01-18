@@ -1,7 +1,8 @@
 Welcome to the iceberg wiki!
 日本語ですいません。
 
-Demo site: https://box.sighash.info/ (SSL対応しました。)
+* Demo site: https://box.sighash.info/ (SSL対応しました。)
+* Ruby gems: https://rubygems.org/gems/ibg
 
 # 仕様
 
@@ -44,7 +45,8 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
 * デモ用のファイル(URL)を設定できるようにする
 * Dockerfile
 * S3対応
-  * ただし、bin/icebergsync.rb コマンドはまだ
+  * ただし、iceberg-sync コマンドはまだ
+* GEMにする
 
 # 今後の予定と妄想
 
@@ -65,11 +67,11 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
 * CryptoJSでのクライアント側での暗号化・復号化
   * サーバーのJavaScriptがハッキングされると盗聴されるリスクがある
 * ファイルのベリファイ(ファイル名のSHA-1と合うか検証)
+* ファイルサイズの表示
 
 ## 優先度低
 
-* GEMにする
-* ファイルサイズの表示
+* iceberg-sync コマンドのS3対応
 * RAWファイルが不適切でないかのチェック(エントロピーを調べる?)
 * 例外をちゃんとrescueする(問題を見つけ次第)
 * ドラッグアンドドロップでのアップロード
@@ -141,4 +143,4 @@ Demo site: https://box.sighash.info/ (SSL対応しました。)
 
 これでは面倒なので、以下のようなリンクから表示すれば自動的にlocalStorageに追加できるようにした。
 
-http://box.sighash.info/show/3f636ca05f41c4a6dfd5f8cbc7a9dc0125b9a9b7?digest=cafcc2df4c3998ba5ab94b5262ef3369502488f7&filename=jBRA8.webm
+https://box.sighash.info/show/3f636ca05f41c4a6dfd5f8cbc7a9dc0125b9a9b7?digest=cafcc2df4c3998ba5ab94b5262ef3369502488f7&filename=jBRA8.webm
