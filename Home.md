@@ -71,6 +71,7 @@ Welcome to the iceberg wiki!
 
 ## 優先度低
 
+* Redis以外の対応(Pure RubyならWindowsで動作させやすいかも)
 * iceberg-sync コマンドのS3対応
 * RAWファイルが不適切でないかのチェック(エントロピーを調べる?)
 * 例外をちゃんとrescueする(問題を見つけ次第)
