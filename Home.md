@@ -73,6 +73,7 @@ Welcome to the iceberg wiki!
 
 ## 優先度低
 
+* ソーシャルボタン(はてブとか)
 * Redis以外の対応(Pure RubyならWindowsで動作させやすいかも)
 * iceberg-sync コマンドのS3対応
 * RAWファイルが不適切でないかのチェック(エントロピーを調べる?)
