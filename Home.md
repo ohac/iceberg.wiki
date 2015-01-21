@@ -39,7 +39,7 @@ Welcome to the iceberg wiki!
 * 動画対応(WebMのみ)
 * Twitter Card対応
   * サマリと1MB以下の画像
-  * 4MiB以下のmp3とm4a (申請中)
+  * 4MiB以下のmp3とm4a
 * トリップ毎の編集機能
   * タイトルを付ける/外す機能
   * スターを付ける/外す機能
