@@ -49,6 +49,8 @@ Welcome to the iceberg wiki!
 * S3対応
   * ただし、iceberg-sync コマンドはまだ
 * GEMにする
+* 共有しやすいUI検討
+  * 暗号化キーの一覧用のファイルは_Keys.txtとしてアップロード、インポート可能(たぶんChromeしか動かない)
 
 # 今後の予定と妄想
 
@@ -57,7 +59,6 @@ Welcome to the iceberg wiki!
 * 国際化(日本語)
 * 回数制限のあるショートURLの生成(キーの大半をサーバーで一時保有する)
 * 共有しやすいUI検討
-  * 暗号化キーの一覧用の拡張子を決め、そのリンクを踏めば一気にキーの取り込みができるとか
   * QRコード(ピュアJavaScriptのライブラリを使うなど)
   * デジカメで記録しやすい画面を作る
 * テキストメモとlocalStorageの連携(import,export)
