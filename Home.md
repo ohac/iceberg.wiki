@@ -59,6 +59,9 @@ Welcome to the iceberg wiki!
 ## 優先度高
 
 * 国際化(日本語)
+* ファーマー用ページ
+  * ブラウザのlocalStorageとFile system APIを使う
+  * 小さいファイルはlocalStorageに保存
 * 共有しやすいUI検討
   * QRコード(ピュアJavaScriptのライブラリを使うなど)
   * デジカメで記録しやすい画面を作る
