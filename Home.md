@@ -87,6 +87,7 @@ Welcome to the iceberg wiki!
 * ファイルのベリファイ(ファイル名のSHA-1と合うか検証)
 * ファイルサイズの表示
 * Copyrightとかが書けるようにする
+* ファイル名やCopyrightとかだけは見せるといったモード
 
 ## 優先度低
 
